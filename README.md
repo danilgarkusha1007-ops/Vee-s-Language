@@ -1,2 +1,2 @@
-# Vee-s-Language
+# Vee's Language
 Vee - programming language.
